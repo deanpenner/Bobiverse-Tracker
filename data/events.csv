@@ -1,0 +1,335 @@
+book,chapter,who,location,status,text
+1,1,Bob,Earth (2016),,Bob Johansson sells his software company and signs a cryonics contract. Killed in a car accident in Las Vegas.
+1,2,Bob,Earth (2133),,"Wakes up 117 years later as a computer replicant, owned by the theocratic US state, FAITH."
+1,13,Bob,En route,,"Launched as FAITH's interstellar probe, heading for Epsilon Eridani."
+1,14,Bob,Epsilon Eridani,,Arrives and starts building a base.
+1,15,Bob,,,Fights off the Brazilian replicant Medeiros.
+1,17,Bob,,,"Makes his first four clones: Riker, Bill, Milo and Mario. Moves into a new ship."
+1,18,Bob,En route to Delta Eridani,,Leaves for Delta Eridani.
+1,27,Bob,Delta Eridani,,"Finds a habitable planet with intelligent natives, the Deltans. His AI, Guppy, assists."
+1,30,Bob,,,"Starts studying Archimedes, a Deltan inventor."
+1,39,Bob,,,"Has made clones Marvin, Luke and Bender."
+1,44,Bob,,,Starts actively helping the Deltans against the gorilloids.
+1,55,Bob,,,The Deltans now worship him as 'the bawbe'.
+2,3,Bob,,,Archimedes learns that Bob makes other Bobs.
+2,12,Bob,,,Gets the SCUT plans and finally joins BobNet.
+2,19,Bob,,,"Hippogriffs attack the Deltans. Bob destroys their island, and the Deltans banish him."
+2,22,Bob,,,Keeps visiting Archimedes in secret.
+2,24,Bob,,,"Has made two more clones, Pete and Victor."
+2,27,Bob,,,Hears from Luke at Kappa Ceti.
+2,41,Bob,,,"After a Deltan riot, plans new villages with Archimedes."
+2,65,Bob,,,Archimedes becomes a grandfather.
+2,71,Bob,,,Starts living among the Deltans in a Deltan-shaped android.
+2,76,Bob,,,Archimedes' wife Diana dies.
+3,1,Bob,Delta Eridani (Eden),,Lives in the village of Camelot as 'Robert'. The planet is now called Eden. Trouble with Fred's gang from Caerleon.
+3,34,Bob,,,Fred's gang kidnaps Archimedes. Archimedes' son Buster kills Fred during the rescue.
+3,50,Bob,,,The Deltan villages start trading with each other.
+3,69,Bob,,,Archimedes dies. Bob leaves Camelot for good.
+3,72,Bob,Leaving Delta Eridani,,Says goodbye to Eden.
+3,76,Bob,"Sol, then deep space",,"Visits Earth where his human life ended, then sets off alone to explore, seeding BobNet relays."
+4,1.2,Bob,En route to Eta Leporis,,"Follows Bender's old course, then turns toward Eta Leporis."
+4,1.3,Bob,Eta Leporis,,His scout drones are destroyed. Argues with Morlock at a moot.
+4,1.5,Bob,,,"Finds Bender's wrecked ship, but Bender's mind (his matrix) is missing."
+4,1.6,Bob,,,Scouts find a dead planet and a giant artificial habitat around the star.
+4,1.12,Bob,,,Learns the habitat's people are the Quinlans; they call it Heaven's River.
+4,1.15,Bob,Eta Leporis · Quin,,"Tests Quinlan-shaped android bodies ('mannies') on the dead Quinlan world, Quin."
+4,1.17,Bob,Eta Leporis · Heaven's River,,"Enters Heaven's River in a manny with Bill, Garfield, Bridget and Will."
+4,1.27,Bob,,,"Loses contact with Bill, Garfield and Bridget at Three Lagoons."
+4,1.32,Bob,,,Lets himself be captured on purpose.
+4,1.34,Bob,,,Finally reaches Bender by radio.
+4,2.12,Bob,,,Finds Bender's matrix in a Resistance hideout.
+4,2.16,Bob,,,"Hides out as a deckhand on a barge and meets Theresa, a retired professor."
+4,2.29,Bob,,,Captured with Bender's matrix. Hugh negotiates with the habitat's AI.
+4,2.30,Bob,,,Bender is brought back to life aboard Bob's ship.
+4,2.33,Bob,,,Visits an aging Theresa at Misty Falls.
+1,17,Riker,Epsilon Eridani,,"One of Bob's first clones. Serious, duty-driven."
+1,18,Riker,,,Picked to go back and check on Earth.
+1,20,Riker,En route to Sol,,"Leaves for Sol with his own clone, Homer."
+1,21,Riker,Sol,,Finds Earth wrecked by nuclear war and Brazilian probes dropping asteroids on it.
+1,26,Riker,,,Contacts survivors through Colonel Butterworth (USE) and agrees to help build colony ships.
+1,38,Riker,,,"Meets Julia Hendricks, a descendant of Bob's sister."
+1,41,Riker,,,Talks to Bill over SCUT and hears about Vulcan and Romulus.
+1,43,Riker,,,Has clones Charles and Arthur working with him.
+1,54,Riker,,,The Exodus colony ships are complete.
+1,58,Riker,,,"Exodus-1 and Exodus-2 leave Sol, escorted by Howard."
+2,7,Riker,,,"A terrorist group, VEHEMENT, is sabotaging the exodus."
+2,23,Riker,,,VEHEMENT blows up one of the orbital farms.
+2,28,Riker,,,Finds Homer has been infected and controlled by VEHEMENT.
+2,43,Riker,,,"Kills VEHEMENT's leader, Bertram Vickers, and destroys its headquarters."
+3,12,Riker,,,Attends Julia's funeral through an android.
+3,36,Riker,,,Tells the UN about a captured Others ship.
+3,64,Riker,,,Leads the defense of Sol as the Others attack.
+3,68,Riker,,,The Battle of Sol ends: the Others are beaten.
+4,1.7,Riker,Omicron² Eridani,,Now goes by Will. Plans a society to help colonists emigrate.
+4,1.17,Riker,,,Joins the Heaven's River expedition through a manny.
+4,2.13,Riker,,,Builds a smaller version of the Bellerophon.
+1,17,Bill,Epsilon Eridani,,One of Bob's first clones. The tinkerer.
+1,18,Bill,,,Stays at Epsilon Eridani to run research and the factory.
+1,20,Bill,,,"Makes his own clone, Garfield."
+1,22,Bill,,,"Sends out Calvin, Goku and Linus."
+1,25,Bill,,,"Invents SCUT, a faster-than-light communicator with a ~25 light-year range, and sends the plans to every Bob."
+1,42,Bill,,,"Starts terraforming EE-2, now named Ragnarök."
+1,51,Bill,,,Learns that Milo is dead. Builds combat Bobs to send to 82 Eridani.
+1,59,Bill,,,Hosts the first Bob-moot. The word 'Bobiverse' is coined.
+2,32,Bill,,,"Linus returns with Henry Roberts, the replicant from Epsilon Indi."
+2,34,Bill,,,Tests a prototype he calls Bullwinkle.
+2,36,Bill,,,Shows off a working asteroid mover.
+2,39,Bill,,,Hosts a moot about the Others.
+2,55,Bill,,,Makes contact with the Others through a probe at Gliese 54.
+2,72,Bill,,,The Bobs fight the Others at Delta Pavonis and lose badly.
+2,74,Bill,,,Comes up with an idea for dealing with the Others.
+2,77,Bill,,,Wakes 8 rescued Pav to decide their people's future.
+3,6,Bill,,,Can now move planets. Makes Icarus and Daedalus for a secret mission.
+3,30,Bill,,,Takes out Medeiros at 82 Eridani; Mack is brought back.
+3,33,Bill,,,Moot: the Others have been spying with monitoring drones.
+3,55,Bill,,,Ragnarök is finally livable.
+3,73,Bill,,,The Bobs talk about declaring they're not humanity's servants.
+4,1.17,Bill,,,Joins the Heaven's River expedition through a manny.
+4,1.30,Bill,,,"Starfleet, a breakaway faction of Bobs, takes credit for crippling BobNet."
+4,2.28,Bill,,,Starfleet declares victory and claims its own territory.
+4,2.31,Bill,,,The habitat's AI attends a moot. The Bobiverse keeps splitting apart.
+1,17,Milo,Epsilon Eridani,,One of Bob's first clones. The wanderer.
+1,18,Milo,En route to Omicron² Eridani,,Heads for Omicron² Eridani.
+1,19,Milo,Omicron² Eridani,,"Discovers and names Vulcan and Romulus, two habitable planets."
+1,23,Milo,En route to 82 Eridani,,Leaves his factory running and moves on to 82 Eridani.
+1,46,Milo,82 Eridani,lost,Ambushed and destroyed by missiles. His backup is incomplete.
+1,17,Mario,Epsilon Eridani,,One of Bob's first clones. The loner.
+1,18,Mario,En route to Beta Hydri,,Heads for Beta Hydri.
+1,57,Mario,Beta Hydri,,Finds planets stripped of metal and life by unknown alien harvesters. Leaves to warn the other Bobs.
+2,10,Mario,Zeta Tucanae,,Finds a whole civilization wiped out. Names the aliens 'the Others'.
+2,13,Mario,Gliese 54,,Builds a station and four new Bobs to investigate the Others.
+2,15,Mario,,,Joins BobNet and warns everyone about the Others.
+3,11,Mario,,,Reports the Others have stripped more systems.
+3,49,Mario,,,Keeps Riker updated on watching the Others' home.
+1,20,Homer,En route to Sol,,Riker's clone. The joker. Travels to Sol with Riker.
+1,21,Homer,Sol,,Working the Earth mission alongside Riker.
+1,52,Homer,,,Runs the orbital farms that keep Earth's survivors fed.
+2,28,Homer,,,Found infected by VEHEMENT malware and cleaned up.
+2,37,Homer,,lost,"Still compromised, he deletes his backups and destroys himself."
+1,20,Garfield,Epsilon Eridani,,Bill's clone and research partner.
+2,44,Garfield,,,Tests a flying android.
+3,32,Garfield,,,Tests the Others' power source with Bill.
+4,1.17,Garfield,,,Joins the Heaven's River expedition through a manny.
+1,22,Calvin,En route to Alpha Centauri,,Built at Epsilon Eridani. Heads for Alpha Centauri.
+1,28,Calvin,Alpha Centauri,,"With Goku, destroys a Brazilian probe factory and starts building warships."
+1,22,Goku,En route to Alpha Centauri,,Built at Epsilon Eridani. Heads for Alpha Centauri.
+1,28,Goku,Alpha Centauri,,Scouts the system and fights alongside Calvin.
+1,22,Linus,Leaving Epsilon Eridani,,Built at Epsilon Eridani alongside Calvin and Goku.
+1,40,Linus,Epsilon Indi,,"Finds a large artificial structure and Henry Roberts, an unstable replicant (not a Bob) who calls himself 'Emperor Mung'."
+2,32,Linus,Epsilon Eridani,,"Comes back to Bill's base with Henry, and reports a habitable planet he calls the Klown Kar Planet."
+1,39,Marvin,Delta Eridani,,Bob's clone. Stays to help with the Deltans for now.
+1,53,Marvin,,,Plans to leave once the project can run without him.
+2,1,Marvin,,,Traces where the Deltans originally came from.
+2,9,Marvin,,,Finds that something once hunted the Deltans nearly to extinction.
+2,22,Marvin,Departed Delta Eridani,,Leaves to explore.
+1,39,Luke,Departed Delta Eridani,,Bob's clone. Has left to explore.
+2,27,Luke,Kappa Ceti,,Checks in with Bob from Kappa Ceti.
+1,39,Bender,Departed Delta Eridani,,Bob's clone. Has left to explore.
+2,52,Bender,Missing,missing,Has never checked in. The Bobs start talking about looking for him.
+4,1.5,Bender,,,"His wrecked ship is found at Eta Leporis, but his matrix is gone."
+4,1.34,Bender,Eta Leporis · Heaven's River,active,Alive: he's been helping a Quinlan Resistance for over a century. Talks to Bob by radio.
+4,2.30,Bender,,,Restored to life aboard Bob's ship.
+1,43,Charles,Sol,,Riker's clone. Helps with the Earth projects.
+1,54,Charles,,,Supervising the colony ships in Earth orbit.
+2,21,Charles,,,Helps Riker investigate VEHEMENT's attacks.
+3,15,Charles,,,Warns that Sol is running out of materials.
+4,2.21,Charles,,,Leads a project to rewarm Earth and bring back extinct species.
+1,43,Arthur,Sol,,Riker's clone. Helps with the Earth projects.
+1,47,Arthur,Sol (near Saturn),lost,Killed by a booby trap while salvaging wreckage.
+1,45,Bart,Alpha Centauri,,A new Bob built at Calvin and Goku's base.
+1,54,Ralph,Sol,,Riker's clone. Working on the colony ships in Earth orbit.
+1,58,Howard,En route to Omicron² Eridani,,Charles's clone. Escorts Exodus-1 and Exodus-2.
+1,61,Howard,Omicron² Eridani,,Arrives with the colonists. Vulcan is chosen for the settlement.
+2,2,Howard,,,Helps the colonists settle Vulcan. Raptors attack.
+2,25,Howard,,,Meets biologist Bridget Sheehy.
+2,31,Howard,,,Introduces Bridget to Stéphane Brodeur.
+2,51,Howard,Leaving Omicron² Eridani,,Bridget and Stéphane marry. Howard leaves and his clone Dexter takes over.
+2,58,Howard,Interstellar space,,Traveling.
+2,67,Howard,HIP 14101,,Explores HIP 14101 and starts building a human-like android.
+2,69,Howard,,,Attends Stéphane's funeral on Vulcan through an android.
+2,75,Howard,,,Meets Bridget in a realistic android body.
+3,2,Howard,Omicron² Eridani,,"Back at Vulcan, close to Bridget."
+3,20,Howard,,,Finds life in the atmosphere of a gas giant at HIP 14101.
+3,23,Howard,,,Bridget dies. Her children try to block her replication.
+3,41,Howard,,,Brings a replicated Bridget online.
+3,56,Howard,HIP 14101,,"With Bridget, launches the floating city Rivendell on the gas giant Odin."
+4,1.13,Howard,,,Visits Marcus at Poseidon with Bridget.
+4,2.19,Howard,,,Plans an expedition with Mario.
+1,60,Khan,82 Eridani,,Leads a nine-Bob squadron against Medeiros. Escapes damaged and swears he'll be back.
+1,60,Hannibal,82 Eridani,lost,Killed by a nuke early in the battle.
+1,60,Elmer,82 Eridani,lost,Sacrifices himself in the battle. Several other squadron Bobs are lost too.
+2,4,Mulder,Eta Cassiopeiae,,"Discovers Poseidon, an ocean world. Makes clones Skinner and Johnny."
+2,6,Mulder,,,Gets the SCUT plans and joins BobNet.
+2,49,Mulder,,,Colonists start settling Poseidon.
+2,62,Mulder,Leaving Eta Cassiopeiae,,Leaves Poseidon.
+2,4,Skinner,Eta Cassiopeiae,,Mulder's clone.
+2,4,Johnny,Eta Cassiopeiae,,Mulder's clone.
+2,8,Sam,Omicron² Eridani,,Arrives at Romulus with the Exodus-3 colony ship.
+2,24,Pete,Leaving Delta Eridani,,Bob's clone. Getting ready to head out.
+2,24,Victor,Leaving Delta Eridani,,Bob's clone. Getting ready to head out.
+2,30,Bashful,Gliese 877,lost,Finds the Others' home system and a Dyson sphere under construction. Destroyed by the Others.
+2,38,Hal,Gliese 877,lost,Follows Bashful's trail and confirms the Others' home. His ship is destroyed.
+2,53,Hal,Gliese 877,active,"Hal is back, scouting Gliese 877 again."
+2,54,Hal,En route to Gliese 54,,Warns that a group of Others is heading for Gliese 54.
+2,46,Rudy,Epsilon Indi,,"Arrives with colonists at the Klown Kar Planet, with Edwin."
+2,46,Edwin,Epsilon Indi,,Arrives with colonists alongside Rudy.
+2,50,Loki,82 Eridani,,Leads a second strike on 82 Eridani. The Bobs claim the system and find two habitable planets and a habitable moon.
+2,51,Dexter,Omicron² Eridani,,Howard's clone. Takes over as the Bob at Vulcan.
+2,60,Claude,Gamma Pavonis,,Arrives at Gamma Pavonis.
+3,53,Claude,,,Refuses to send his defense force to Sol.
+4,2.7,Claude,,,Colonists try to arrest him and seize Bob assets in the Battle of Newholme.
+2,61,Oliver,Alpha Centauri,,Comes online at Alpha Centauri.
+2,63,Jacques,Delta Pavonis,,"Discovers the Pav, an intelligent species in its industrial age."
+2,68,Jacques,,,Catalogs the Pav world and society.
+2,72,Jacques,,,"The Bobs lose the Battle of Delta Pavonis. 20,000 Pav are rescued in stasis."
+3,45,Jacques,HIP 84051 (New Pav),,Arrives ahead of the Pav colony ships.
+3,48,Jacques,,,Helps the Pav settle their new world.
+3,74,Jacques,,,Tells the Pav the Others have been defeated.
+4,1.1,Jacques,,,Sells factories to the Pav. Phineas and Ferb head out.
+2,73,Phineas,Delta Pavonis,,"With Ferb, collects 20,000 Pav into stasis."
+4,1.1,Phineas,Leaving Pav space,,Heads out with Ferb.
+2,73,Ferb,Delta Pavonis,,"With Phineas, collects 20,000 Pav into stasis."
+4,1.1,Ferb,Leaving Pav space,,Heads out with Phineas.
+3,3,Marcus,Eta Cassiopeiae,,"Looks after Poseidon, where the ruling council is cracking down."
+3,13,Marcus,,,Shows the revolutionaries his flying cities.
+3,31,Marcus,,,Wins the fight against the council.
+3,35,Marcus,,,Arranges elections.
+4,1.13,Marcus,,,Shows Howard and Bridget underwater mannies.
+4,1.20,Marcus,,,Warns Poseidon's leaders about Starfleet.
+3,6,Icarus,Leaving Epsilon Eridani,,Sent with Daedalus on a secret mission against the Others.
+3,17,Icarus,En route to Gliese 877,,Heading for the Others' home star.
+3,43,Icarus,,,Approaches the Others' home system.
+3,70,Icarus,Gliese 877,,"With Daedalus, smashes two planet-sized bodies into the star and destroys the Others' home."
+3,6,Daedalus,Leaving Epsilon Eridani,,Sent with Icarus on a secret mission against the Others.
+3,17,Daedalus,En route to Gliese 877,,Heading for the Others' home star.
+3,70,Daedalus,Gliese 877,,"With Icarus, destroys the Others' home system."
+3,18,Mack,82 Eridani,,Arrives with the first colonists.
+3,21,Mack,,lost,Disabled by Medeiros; his matrix survives.
+3,30,Mack,,active,Brought back online after Medeiros is gone.
+3,42,Mack,,,Finds no trace of Medeiros left.
+3,22,Herschel,Delta Pavonis,,"With Neil, investigates a derelict Others cargo ship."
+3,27,Herschel,,,Powers the ship up. It's later named the Bellerophon.
+3,38,Herschel,En route to Sol,,Flying the Bellerophon toward Earth.
+3,57,Herschel,Sol,,Arrives as the Others close in.
+3,67,Herschel,,,Finishes loading Earth's people into the Bellerophon.
+3,75,Herschel,En route to 82 Eridani,,Carries humanity from Sol to 82 Eridani.
+4,1.4,Herschel,HIP 84051 (New Pav),,Gathers volunteers for a distant colony.
+4,1.10,Herschel,,,Contacts a group called Ever Onward.
+3,22,Neil,Delta Pavonis,,"With Herschel, investigates a derelict Others cargo ship."
+3,38,Neil,En route to Sol,,Flying the Bellerophon toward Earth.
+3,57,Neil,Sol,,Arrives as the Others close in.
+3,75,Neil,En route to 82 Eridani,,Carries humanity from Sol to 82 Eridani.
+4,1.4,Neil,HIP 84051 (New Pav),,Working with Herschel on a new colony.
+3,73,Thor,,,"Sums up the moot: Bobs are their own species, Homo sideria."
+4,1.3,Morlock,,,Also called Jeremy. Argues with Bob at a moot.
+4,1.9,Gandalf,,,"Leads the Gamers, a faction of Bobs. Helps plan the expedition."
+4,1.23,Gandalf,,,Says the Gamers are done helping.
+4,1.9,Locutus,,,"Speaks for the Borg, a faction of Bobs."
+4,1.9,Hugh,,,A Skippy (a faction of Bobs). Helps plan the expedition.
+4,2.5,Hugh,Eta Leporis,,Arrives at Eta Leporis.
+4,2.23,Hugh,Eta Leporis · Heaven's River,,Meets up with Bob inside Heaven's River.
+4,2.27,Hugh,,,Captured in Garack's Spine.
+4,2.29,Hugh,,,"Negotiates a deal with the habitat's AI, the Administrator."
+4,2.17,Kevin,,,A Gamer. Betrays Bill in a D&D game.
+4,2.24,Lenny,,,Starfleet's spokesman. Says Starfleet is protecting the Bobiverse from a threat.
+1,40,Henry Roberts,Epsilon Indi,,An Australian replicant who calls himself 'Emperor Mung'.
+2,32,Henry Roberts,Epsilon Eridani,,Comes back with Linus and joins BobNet.
+3,41,Bridget,Omicron² Eridani,,"Howard's partner, a human biologist replicated after her death."
+3,44,Bridget,,,Attends her first moot.
+3,56,Bridget,HIP 14101,,Builds the floating city Rivendell on Odin with Howard.
+4,1.12,Bridget,,,Joins the Heaven's River expedition as its biologist.
+1,1,Sol,,,"Earth, 2016. Bob's original life."
+1,2,Sol,,,"2133: the US is now FAITH, a theocracy. Nations race to launch replicant probes."
+1,21,Sol,,,Earth wrecked by nuclear war; Brazilian probes are bombarding it.
+1,26,Sol,,,Survivors include the USE enclave under Colonel Butterworth.
+1,38,Sol,,,Political fights over who leaves first; eco-terrorist group VEHEMENT.
+1,52,Sol,,,Homer's orbital farms feed the survivors.
+1,54,Sol,,,"Colony ships Exodus-1, -2 and -3 are built."
+1,58,Sol,,,Exodus-1 and -2 leave for Omicron² Eridani.
+2,7,Sol,,,VEHEMENT sabotages the exodus.
+2,43,Sol,,,VEHEMENT's leader is killed.
+3,52,Sol,,,Earth's last big farm fails. The planet is freezing.
+3,64,Sol,,,The Battle of Sol begins.
+3,68,Sol,,,"The Others are beaten; about 150,000 people die in Cuba."
+3,75,Sol,,,The remaining humans leave for 82 Eridani.
+4,2.21,Sol,,,Charles starts rewarming Earth and bringing back extinct species.
+1,13,Epsilon Eridani,,,Bob's first destination.
+1,16,Epsilon Eridani,,,Planet EE-2 looks potentially habitable.
+1,25,Epsilon Eridani,,,Bill's lab: SCUT invented here.
+1,42,Epsilon Eridani,,,EE-2 renamed Ragnarök; Bill starts terraforming it.
+1,59,Epsilon Eridani,,,Hosts the first Bob-moot (virtual).
+2,39,Epsilon Eridani,,,Moots about the Others.
+3,55,Epsilon Eridani,,,Ragnarök becomes livable.
+1,18,Omicron² Eridani,,,Milo's target.
+1,19,Omicron² Eridani,,,Two habitable planets: Vulcan and Romulus.
+1,61,Omicron² Eridani,,,Colonists arrive; Vulcan chosen.
+2,2,Omicron² Eridani,,,"The Vulcan colony, Landing, fights off raptors."
+2,20,Omicron² Eridani,,,Romulus is being settled too.
+2,51,Omicron² Eridani,,,Dexter takes over as the system's Bob.
+4,1.7,Omicron² Eridani,,,Will helps colonists emigrate.
+1,18,Delta Eridani,,,Bob's target.
+1,27,Delta Eridani,,,Planet 4 has intelligent natives: the Deltans.
+1,30,Delta Eridani,,,"Archimedes, the young Deltan inventor."
+1,39,Delta Eridani,,,Gorilloids prey on the Deltans.
+1,48,Delta Eridani,,,Bob guides the tribe's migration to a new village.
+2,9,Delta Eridani,,,The Deltans were once nearly wiped out by a predator.
+2,19,Delta Eridani,,,Hippogriffs attack; Bob destroys their island and is banished.
+2,47,Delta Eridani,,,A second Deltan village forms.
+3,1,Delta Eridani,,,The planet is called Eden. Bob lives in Camelot; rival village Caerleon.
+3,50,Delta Eridani,,,The villages trade.
+3,69,Delta Eridani,,,Archimedes dies.
+1,18,Beta Hydri,,,Mario's target.
+1,57,Beta Hydri,,,Planets stripped bare by unknown alien harvesters.
+1,22,Alpha Centauri,,,Calvin and Goku's target.
+1,28,Alpha Centauri,,,Brazilian probe factory destroyed.
+1,45,Alpha Centauri,,,Bobs building a base here.
+2,61,Alpha Centauri,,,Oliver comes online here.
+1,40,Epsilon Indi,,,"Huge artificial structure; Henry Roberts, 'Emperor Mung'."
+2,32,Epsilon Indi,,,"Has a habitable planet, the Klown Kar Planet."
+2,46,Epsilon Indi,,,Colonists arrive.
+1,23,82 Eridani,,,Milo's next target.
+1,46,82 Eridani,,,Missile trap: Milo destroyed.
+1,51,82 Eridani,,,Medeiros is involved.
+1,60,82 Eridani,,,Khan's squadron fights Medeiros here.
+2,50,82 Eridani,,,Loki's strike claims the system: two habitable planets and a moon.
+3,18,82 Eridani,,,The first colonists arrive.
+3,30,82 Eridani,,,Medeiros is destroyed.
+3,75,82 Eridani,,,Earth's remaining humans head here.
+2,4,Eta Cassiopeiae,,,"Poseidon, an ocean world."
+2,49,Eta Cassiopeiae,,,Colonists settle Poseidon.
+3,3,Eta Cassiopeiae,,,Poseidon's council cracks down on colonists.
+3,31,Eta Cassiopeiae,,,The council falls.
+2,10,Zeta Tucanae,,,A civilization destroyed by the Others.
+2,13,Gliese 54,,,Mario's station.
+2,55,Gliese 54,,,Bill contacts the Others here through a probe.
+2,27,Kappa Ceti,,,Luke is here.
+2,30,Gliese 877,,,"The Others' home system, with a Dyson sphere being built."
+3,70,Gliese 877,,,Its star is destroyed.
+2,60,Gamma Pavonis,,,Claude's system.
+4,2.7,Gamma Pavonis,,,Battle of Newholme.
+2,63,Delta Pavonis,,,Home of the Pav.
+2,72,Delta Pavonis,,,Battle of Delta Pavonis: the Bobs lose.
+2,77,Delta Pavonis,,,The Others finish stripping the Pav world.
+3,22,Delta Pavonis,,,A derelict Others ship is found here.
+2,67,HIP 14101,,,Howard explores here.
+3,20,HIP 14101,,,Life in the clouds of the gas giant Odin.
+3,56,HIP 14101,,,The floating city Rivendell is built on Odin.
+3,45,HIP 84051,,,New Pav: the Pav's new home world.
+4,1.2,Eta Leporis,,,Where Bender's trail leads.
+4,1.6,Eta Leporis,,,A dead planet and a vast artificial habitat.
+4,1.12,Eta Leporis,,,"Heaven's River: a tube-shaped habitat wound around the star, home of the Quinlans."
+4,1.15,Eta Leporis,,,"The dead planet is Quin, the Quinlans' original world."
+5,6,Fearless Leader,Skippyland,,Leads the Skippies.
+5,32,George,Interstellar,,"An early Bob, exploring toward galactic north."
+5,38,Hector,,,"A distant-generation Bob, about 18th generation."
+5,41,Benny,Sol,,Working in the Sol system.
+5,41,Gerry,Sol,,Working in the Sol system.
+5,67,Harry,Skippyland,,Known as Mud.
+5,16,Theresa,Eta Leporis,,Replicated; lives on in a Quinlan virtual world.
+6,1,Kevin,,lost,Lost early in Book 6.
+6,3,Greg,Interstellar,,A solo explorer.
+6,14,Phil,,missing,Missing at the edge of explored space.
+6,14,Sauron,,missing,Missing at the edge of explored space.
+6,14,Darkseid,,missing,Missing at the edge of explored space.
+6,34,Dylan,,,Exploring a wormhole network.
+6,37,Bobbi,,,"Per fan sources, the first Bob to present as female."

@@ -1,0 +1,4 @@
+name,first_book,first_chapter,ra_hours,dec_degrees,distance_ly,view_radius_ly
+Sol neighbourhood,1,1,0,0,0,60
+Galactic core,5,1,17.76112,-29.00781,26670,4000
+NGC 6934,6,46,20.56983,7.40444,50900,1500

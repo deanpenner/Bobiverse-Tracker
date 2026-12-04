@@ -1,0 +1,19 @@
+name,first_book,first_chapter,ra_hours,dec_degrees,distance_ly,approximate,color
+Sol,1,1,0,0,0,,#ffe9a8
+Epsilon Eridani,1,13,3.549,-9.46,10.5,,#ffc58a
+Omicron² Eridani,1,18,4.254,-7.65,16.3,,#ffc58a
+Delta Eridani,1,18,3.721,-9.76,29.5,,#ffcf94
+Beta Hydri,1,18,0.429,-77.25,24.3,,#fff0c0
+Alpha Centauri,1,22,14.66,-60.83,4.37,,#ffe9a8
+Epsilon Indi,1,40,22.056,-56.79,11.87,,#ffc58a
+82 Eridani,1,23,3.332,-43.07,19.7,,#ffe9a8
+Eta Cassiopeiae,2,4,0.818,57.82,19.4,,#ffeec0
+Zeta Tucanae,2,10,0.335,-64.87,28,,#fff6dc
+Gliese 54,2,13,1.17,-67.4,25.9,,#ff9a6a
+Kappa Ceti,2,27,3.322,3.37,29.9,,#ffe9a8
+Gliese 877,2,30,22.92,-75.5,28,,#ff9a6a
+Gamma Pavonis,2,60,21.442,-65.37,30.2,,#fff6dc
+Delta Pavonis,2,63,20.145,-66.18,19.9,,#ffe9a8
+HIP 14101,2,67,3.03,-23.62,28,yes,#ffd7a0
+HIP 84051,3,45,17.183,-52.5155,41.68,,#ffd7a0
+Eta Leporis,4,1.2,5.94,-14.17,49,,#f4f6ff

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bob Map</title>
+<meta name="description" content="A spoiler-free 3D star map and family tree for Dennis E. Taylor's Bobiverse books.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Caveat:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("bobmap.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="Bob Map home">
+      <svg class="probe" viewBox="0 0 48 48" aria-hidden="true"><path class="orbit" d="M4 30c6 9 34 9 40-2" fill="none"/><line x1="24" y1="9" x2="24" y2="3"/><circle class="tip" cx="24" cy="3" r="2"/><circle class="body" cx="24" cy="21" r="12"/><circle class="eye" cx="20" cy="20" r="1.8"/><circle class="eye" cx="28" cy="20" r="1.8"/><path class="smile" d="M19.5 25c2.5 2.6 6.5 2.6 9 0" fill="none"/><rect class="panel-l" x="2" y="18" width="8" height="6" rx="1.5"/><rect class="panel-r" x="38" y="18" width="8" height="6" rx="1.5"/></svg>
+      <span>Bob Map</span>
+    </a>
+    <div class="top-tools">
+      <button class="icon" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sun" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1M4.9 19.1 7 17m10-10 2.1-2.1"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+      <button class="i" type="button" data-tip="about" aria-label="About this page">i</button>
+      <a class="icon" id="repoLink" href="https://github.com/deanpenner/Bobiverse-Tracker" aria-label="Project on GitHub" title="Project on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+    </div>
+  </header>
+
+  <div class="layout">
+  <div class="side">
+  <section class="card reading" aria-label="Reading position">
+    <div class="seg" id="bookSeg" role="group" aria-label="Book"></div>
+    <div class="chrow">
+      <button type="button" class="btn" id="prev" aria-label="Previous chapter">‹</button>
+      <label for="chapter" class="sr">Last chapter read</label>
+      <select id="chapter"></select>
+      <button type="button" class="btn" id="next" aria-label="Next chapter">›</button>
+    </div>
+    <button type="button" id="conf" class="conf" hidden></button>
+    <button class="i" type="button" data-tip="reading" aria-label="How spoiler protection works">i</button>
+    <div class="unv"><button type="button" class="btn" id="unvBtn" aria-pressed="false" hidden>Show unverified books</button><button class="i" type="button" data-tip="unverified" aria-label="About unverified books">i</button></div>
+  </section>
+
+  <section class="counters" aria-label="Counts">
+    <div class="tile"><b id="cActive">0</b><span>Bobs</span></div>
+    <div class="tile"><b id="cLost">0</b><span>Lost</span></div>
+    <div class="tile"><b id="cGen">0</b><span>Max gen</span></div>
+    <div class="tile"><b id="cSys">0</b><span>Systems</span></div>
+    <button class="i corner" type="button" data-tip="counts" aria-label="About these counts">i<em id="factDot" hidden></em></button>
+  </section>
+  <section class="card info" id="infoBox" aria-live="polite"></section>
+  <section class="card wherebox"><h2>Who's where</h2><div id="where"></div></section>
+  </div>
+  <div class="main">
+
+  <section class="stage" id="stage" aria-label="3D star map">
+    <canvas id="gl"></canvas>
+    <div id="labels"></div>
+    <div class="hud" id="hud"></div>
+    <div class="tools">
+      <button type="button" id="tNames" aria-pressed="true">Names</button>
+      <button type="button" id="tNeigh" aria-pressed="true">Other stars</button>
+      <button type="button" id="tRoutes" aria-pressed="true">Past routes</button>
+      <button type="button" id="tGrid" aria-pressed="true">Grid</button>
+      <button type="button" id="tGalaxy" hidden>Galaxy</button>
+      <button type="button" id="tReset">Reset view</button>
+    </div>
+    <button class="i stage-i" type="button" data-tip="map" aria-label="About the map">i</button>
+    <div class="gal-regions" id="galRegions" hidden></div>
+    <div class="loading" id="loading">Loading…</div>
+  </section>
+
+  <section class="card tl" aria-label="Timeline">
+    <button type="button" id="play" aria-label="Play">▶</button>
+    <div class="track">
+      <div id="ticks"></div>
+      <label for="year" class="sr">Story year</label>
+      <input type="range" id="year" min="2133" max="2189" step="0.02" value="2189">
+      <div class="ends"><span id="yMin"></span><span id="yMax"></span></div>
+    </div>
+    <select id="speed" aria-label="Playback speed"><option value="1">1 yr/s</option><option value="3" selected>3 yr/s</option><option value="8">8 yr/s</option></select>
+  </section>
+
+  </div>
+  </div>
+
+  <section class="card" aria-labelledby="treeH">
+    <div class="phead"><h2 id="treeH">Family tree</h2><button class="i" type="button" data-tip="tree" aria-label="About the family tree">i</button></div>
+    <div class="scroll" id="tree"></div>
+  </section>
+
+  <footer class="foot">
+    <span>Fan-made · not affiliated with Dennis E. Taylor</span>
+    <a href="https://github.com/deanpenner/Bobiverse-Tracker/issues/new/choose">Suggest a fix</a>
+  </footer>
+</div>
+
+<div class="pop" id="pop" role="dialog" aria-modal="false" hidden><div id="popBody"></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

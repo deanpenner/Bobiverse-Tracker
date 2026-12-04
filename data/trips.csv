@@ -1,0 +1,54 @@
+bob,from,to,depart_year,arrive_year,reveal_book,reveal_chapter,departure_reveal_book,departure_reveal_chapter
+Bob,Sol,Epsilon Eridani,2133.63,2144.6,1,13,,
+Bob,Epsilon Eridani,Delta Eridani,2145.7,2165.3,1,18,,
+Milo,Epsilon Eridani,Omicron² Eridani,2145.7,2152.5,1,18,,
+Milo,Omicron² Eridani,82 Eridani,2153.1,2165.6,1,23,,
+Mario,Epsilon Eridani,Beta Hydri,2145.7,2169.6,1,18,,
+Riker,Epsilon Eridani,Sol,2145.95,2157.05,1,20,,
+Homer,Epsilon Eridani,Sol,2145.95,2157.05,1,20,,
+Calvin,Epsilon Eridani,Alpha Centauri,2150.7,2163.8,1,22,,
+Goku,Epsilon Eridani,Alpha Centauri,2150.7,2163.8,1,22,,
+Linus,Epsilon Eridani,Epsilon Indi,2150.7,2165.3,1,40,1,22
+Luke,Delta Eridani,Kappa Ceti,2165.8,2173.8,2,27,1,39
+Bender,Delta Eridani,Eta Leporis,2165.8,2195.3,4,1.5,1,39
+Howard,Sol,Omicron² Eridani,2171.3,2188.7,1,58,,
+Khan,Epsilon Eridani,82 Eridani,2174.1,2185.25,1,60,,
+Hannibal,Epsilon Eridani,82 Eridani,2174.1,2185.25,1,60,,
+Elmer,Epsilon Eridani,82 Eridani,2174.1,2185.25,1,60,,
+Mulder,Epsilon Eridani,Eta Cassiopeiae,2150.5,2170.5,2,4,,
+Sam,Sol,Omicron² Eridani,2171.3,2189.3,2,8,,
+Mario,Beta Hydri,Zeta Tucanae,2169.7,2176.9,2,10,,
+Mario,Zeta Tucanae,Gliese 54,2176.95,2180.35,2,13,,
+Marvin,Delta Eridani,,2173.95,,,,2,22
+Pete,Delta Eridani,,2174.3,,,,2,24
+Victor,Delta Eridani,,2174.3,,,,2,24
+Bashful,Gliese 54,Gliese 877,2180.6,2187.6,2,30,,
+Hal,Gliese 54,Gliese 877,2181.4,2188.4,2,38,,
+Hal,Gliese 877,Gliese 54,2196.5,2203.5,2,54,,
+Rudy,Sol,Epsilon Indi,2177.7,2190.1,2,46,,
+Edwin,Sol,Epsilon Indi,2177.7,2190.1,2,46,,
+Loki,Epsilon Eridani,82 Eridani,2182.95,2195.85,2,50,,
+Howard,Omicron² Eridani,HIP 14101,2195.3,2210.4,2,67,2,51
+Mulder,Eta Cassiopeiae,,2201.85,,,,2,62
+Icarus,Epsilon Eridani,Gliese 877,2223.2,2251.1,3,17,3,6
+Daedalus,Epsilon Eridani,Gliese 877,2223.2,2251.1,3,17,3,6
+Jacques,Delta Pavonis,HIP 84051,2221.6,2247.4,3,45,,
+Phineas,Delta Pavonis,HIP 84051,2221.6,2247.4,4,1.1,,
+Ferb,Delta Pavonis,HIP 84051,2221.6,2247.4,4,1.1,,
+Bob,Delta Eridani,Sol,2233.8,2263.8,3,76,3,72
+Herschel,Delta Pavonis,Sol,2236.7,2257.1,3,38,,
+Neil,Delta Pavonis,Sol,2236.7,2257.1,3,38,,
+Herschel,Sol,82 Eridani,2259.05,2279.3,3,75,,
+Neil,Sol,82 Eridani,2259.05,2279.3,3,75,,
+Bob,Sol,Eta Leporis,2263.9,2331.7,4,1.2,3,76
+Linus,Epsilon Indi,Epsilon Eridani,2165.4,2178.4,2,32,,
+Henry Roberts,Epsilon Indi,Epsilon Eridani,2165.4,2178.4,2,32,,
+Claude,Gliese 54,Gamma Pavonis,,2205.4,2,60,,
+Jacques,Gliese 54,Delta Pavonis,,2207.1,2,63,,
+Mack,Sol,82 Eridani,,2220.8,3,18,,
+Herschel,82 Eridani,HIP 84051,,2332.8,4,1.4,,
+Neil,82 Eridani,HIP 84051,,2332.8,4,1.4,,
+Riker,Sol,Omicron² Eridani,,2333.45,4,1.7,,
+Phineas,HIP 84051,,2331.9,,,,4,1.1
+Ferb,HIP 84051,,2331.9,,,,4,1.1
+Hugh,,Eta Leporis,,2334.55,4,2.5,,

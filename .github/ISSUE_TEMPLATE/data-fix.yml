@@ -1,0 +1,25 @@
+name: Suggest a data fix or addition
+description: A Bob, star system, trip or note that's missing or wrong.
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Please give the **first chapter where a reader learns this**, so it never shows up early."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options: [A Bob, A star system, A trip, A note or fact, Something else]
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Book and chapter
+      placeholder: "Book 2, Chapter 30  (Heaven's River: Part 2, Chapter 5)"
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      placeholder: "Bashful is Mario's clone and lives at Gliese 54."
+    validations: {required: true}

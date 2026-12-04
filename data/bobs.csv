@@ -1,0 +1,67 @@
+name,first_book,first_chapter,parent,generation,home_system,home_since,type,parent_note,confidence
+Bob,1,1,,1,Sol,2133.45,bob,,
+Riker,1,17,Bob,2,Epsilon Eridani,2145.55,bob,,
+Bill,1,17,Bob,2,Epsilon Eridani,2145.55,bob,,
+Milo,1,17,Bob,2,Epsilon Eridani,2145.55,bob,,
+Mario,1,17,Bob,2,Epsilon Eridani,2145.55,bob,,
+Homer,1,20,Riker,3,Epsilon Eridani,2145.9,bob,,
+Garfield,1,20,Bill,3,Epsilon Eridani,2145.9,bob,,
+Calvin,1,22,Bill,3,Epsilon Eridani,2150.7,bob,,
+Goku,1,22,Bill,3,Epsilon Eridani,2150.7,bob,,
+Linus,1,22,Bill,3,Epsilon Eridani,2150.7,bob,,
+Marvin,1,39,Bob,2,Delta Eridani,2165.5,bob,,
+Luke,1,39,Bob,2,Delta Eridani,2165.5,bob,,
+Bender,1,39,Bob,2,Delta Eridani,2165.5,bob,,
+Charles,1,43,Riker,3,Sol,2158.2,bob,,
+Arthur,1,43,Riker,3,Sol,2158.2,bob,,
+Bart,1,45,Calvin,4,Alpha Centauri,2165,bob,built by Calvin and Goku's factory,
+Ralph,1,54,Riker,3,Sol,2170,bob,,
+Howard,1,58,Charles,4,Sol,2171,bob,,
+Khan,1,60,Bill,3,Epsilon Eridani,2174.05,bob,one of the Bobs Bill built to avenge Milo,
+Hannibal,1,60,Bill,3,Epsilon Eridani,2174.05,bob,in Khan's squadron,
+Elmer,1,60,Bill,3,Epsilon Eridani,2174.05,bob,in Khan's squadron,
+Mulder,2,4,Bill,3,Epsilon Eridani,2150.5,bob,,
+Skinner,2,4,Mulder,4,Eta Cassiopeiae,2171,bob,,
+Johnny,2,4,Mulder,4,Eta Cassiopeiae,2171,bob,,
+Sam,2,8,Charles,4,Sol,2171,bob,per one fan source,
+Pete,2,24,Bob,2,Delta Eridani,2174.2,bob,,
+Victor,2,24,Bob,2,Delta Eridani,2174.2,bob,,
+Bashful,2,30,Mario,3,Gliese 54,2180.4,bob,,
+Hal,2,38,Mario,3,Gliese 54,2180.4,bob,,
+Rudy,2,46,Riker,3,Sol,2177.5,bob,,
+Edwin,2,46,Riker,3,Sol,2177.5,bob,,
+Loki,2,50,Khan,4,Epsilon Eridani,2182.8,bob,,
+Dexter,2,51,Howard,5,Omicron² Eridani,2195.3,bob,,
+Claude,2,60,Mario,3,Gliese 54,2180.4,bob,fan sources differ on his parent,
+Oliver,2,61,Bill,3,Alpha Centauri,2205.7,bob,per fan timeline,
+Jacques,2,63,Mario,3,Gliese 54,2180.4,bob,fan sources differ on his parent,
+Phineas,2,73,Jacques,4,Delta Pavonis,2217.1,bob,,
+Ferb,2,73,Jacques,4,Delta Pavonis,2217.1,bob,,
+Marcus,3,3,Mulder,4,Eta Cassiopeiae,2195,bob,per fan timeline,
+Icarus,3,6,Bill,3,Epsilon Eridani,2223.1,bob,,
+Daedalus,3,6,Bill,3,Epsilon Eridani,2223.1,bob,,
+Mack,3,18,Khan,4,Sol,2200,bob,per one fan source,
+Herschel,3,22,,8,Delta Pavonis,2227.2,bob,one of two 8th-generation Bobs; parent not given,
+Neil,3,22,,8,Delta Pavonis,2227.2,bob,one of two 8th-generation Bobs; parent not given,
+Thor,3,73,Calvin,4,,,bob,,
+Morlock,4,1.3,,,,,bob,,
+Gandalf,4,1.9,,,,,bob,,
+Locutus,4,1.9,,,,,bob,,
+Hugh,4,1.9,,,,,bob,,
+Kevin,4,2.17,,24,,,bob,,low
+Lenny,4,2.24,,,,,bob,,
+Henry Roberts,1,40,,,Epsilon Indi,2165.3,replicant,,
+Bridget,3,41,,,HIP 14101,2220.8,replicant,,
+Fearless Leader,5,6,,,,,bob,,medium
+George,5,32,,,,,bob,,medium
+Hector,5,38,,18,,,bob,Not the early Hector lost at 82 Eridani,medium
+Benny,5,41,,,Sol,,bob,,medium
+Gerry,5,41,,,Sol,,bob,Descends from Charles; exact parent unclear,medium
+Harry,5,67,,,,,bob,,medium
+Theresa,5,16,,,Eta Leporis,,replicant,,medium
+Greg,6,3,,,,,bob,,low
+Phil,6,14,,,,,bob,,low
+Sauron,6,14,,,,,bob,,low
+Darkseid,6,14,,,,,bob,,low
+Dylan,6,34,,,,,bob,,low
+Bobbi,6,37,,,,,bob,,low

@@ -1,0 +1,425 @@
+book,chapter,pov,date,place
+1,1,Bob,2016,Earth
+1,2,Bob,2133-06,Earth
+1,3,Bob,2133-06,Earth
+1,4,Bob,2133-07,Earth
+1,5,Bob,2133-07,Earth
+1,6,Bob,2133-07,Earth
+1,7,Bob,2133-07,Earth
+1,8,Bob,2133-08,Earth
+1,9,Bob,2133-08,Earth
+1,10,Bob,2133-08,Earth
+1,11,Bob,2133-08,Earth
+1,12,Bob,2133-08,Earth
+1,13,Bob,2133-08,En route
+1,14,Bob,2144-08,Epsilon Eridani
+1,15,Bob,2144-09,Epsilon Eridani
+1,16,Bob,2144-09,Epsilon Eridani
+1,17,Bob,2145-07,Epsilon Eridani
+1,18,Bill,2145-09,Epsilon Eridani
+1,19,Milo,2152-07,Omicron² Eridani
+1,20,Bill,2145-12,Epsilon Eridani
+1,21,Riker,2157-01,Sol
+1,22,Bill,2150-09,Epsilon Eridani
+1,23,Milo,2153-02,Omicron² Eridani
+1,24,Riker,2157-04,Sol
+1,25,Bill,2151-09,Epsilon Eridani
+1,26,Riker,2157-04,Sol
+1,27,Bob,2165-04,Delta Eridani
+1,28,Calvin,2163-11,Alpha Centauri
+1,29,Riker,2157-09,Sol
+1,30,Bob,2165-04,Delta Eridani
+1,31,Riker,2158-01,Sol
+1,32,Bill,2158-10,Epsilon Eridani
+1,33,,2158-09,
+1,34,Homer,2158-09,Sol
+1,35,Bob,2165-07,Delta Eridani
+1,36,Riker,2158-09,Sol
+1,37,Bob,2165-08,Delta Eridani
+1,38,Riker,2158-11,Sol
+1,39,Bob,2165-10,Delta Eridani
+1,40,Linus,2165-04,Epsilon Indi
+1,41,Riker,2162-05,Sol
+1,42,Bill,2162-04,Epsilon Eridani
+1,43,Riker,2164-09,Sol
+1,44,Bob,2166-01,Delta Eridani
+1,45,Bill,2165-01,Epsilon Eridani
+1,46,Milo,2165-08,82 Eridani
+1,47,Riker,2166-01,Sol
+1,48,Bob,2166-05,Delta Eridani
+1,49,Riker,2166-05,Sol
+1,50,Bob,2166-06,Delta Eridani
+1,51,Bill,2174-01,Epsilon Eridani
+1,52,Riker,2168-01,Sol
+1,53,Bob,2166-06,Delta Eridani
+1,54,Riker,2170-10,Sol
+1,55,Bob,2166-07,Delta Eridani
+1,56,Bill,2167-03,Epsilon Eridani
+1,57,Mario,2169-08,Beta Hydri
+1,58,Riker,2171-04,Sol
+1,59,Bill,2172-05,Epsilon Eridani
+1,60,Khan,2185-04,82 Eridani
+1,61,Howard,2188-09,Omicron² Eridani
+2,1,Bob,2167-02,Delta Eridani
+2,2,Howard,2188-09,Omicron² Eridani
+2,3,Bob,2167-03,Delta Eridani
+2,4,Mulder,2170-10,Eta Cassiopeiae
+2,5,Howard,2188-12,Omicron² Eridani
+2,6,Mulder,2171-04,Eta Cassiopeiae
+2,7,Riker,2171-07,Sol
+2,8,Howard,2189-04,Omicron² Eridani
+2,9,Bob,2169-09,Delta Eridani
+2,10,Mario,2176-11,Zeta Tucanae
+2,11,Bob,2169-11,Delta Eridani
+2,12,Bill,2171-05,Epsilon Eridani
+2,13,Mario,2180-05,Gliese 54
+2,14,Riker,2170-12,Sol
+2,15,Mario,2180-11,Gliese 54
+2,16,Howard,2189-09,Omicron² Eridani
+2,17,Bob,2171-05,Delta Eridani
+2,18,Riker,2172-09,Sol
+2,19,Bob,2172-06,Delta Eridani
+2,20,Howard,2189-10,Omicron² Eridani
+2,21,Riker,2174-12,Sol
+2,22,Bob,2173-12,Delta Eridani
+2,23,Riker,2175-09,Sol
+2,24,Bob,2174-03,Delta Eridani
+2,25,Howard,2189-11,Omicron² Eridani
+2,26,Riker,2175-12,Sol
+2,27,Bob,2178-03,Delta Eridani
+2,28,Riker,2175-12,Sol
+2,29,Howard,2190-04,Omicron² Eridani
+2,30,Bashful,2187-11,Gliese 877
+2,31,Howard,2191-01,Omicron² Eridani
+2,32,Bill,2178-05,Epsilon Eridani
+2,33,Bob,2180-01,Delta Eridani
+2,34,Bill,2185-06,Epsilon Eridani
+2,35,Howard,2192-09,Omicron² Eridani
+2,36,Bill,2187-03,Epsilon Eridani
+2,37,Riker,2176-08,Sol
+2,38,Hal,2188-05,Gliese 877
+2,39,Bill,2188-08,Epsilon Eridani
+2,40,Riker,2178-02,Sol
+2,41,Bob,2182-07,Delta Eridani
+2,42,Howard,2193-03,Omicron² Eridani
+2,43,Riker,2178-03,Sol
+2,44,Bill,2189-03,Epsilon Eridani
+2,45,Howard,2193-08,Omicron² Eridani
+2,46,Rudy,2190-02,Epsilon Indi
+2,47,Bob,2182-09,Delta Eridani
+2,48,Howard,2193-09,Omicron² Eridani
+2,49,Mulder,2195-03,Eta Cassiopeiae
+2,50,Loki,2195-11,82 Eridani
+2,51,Howard,2195-04,Omicron² Eridani
+2,52,Bill,2195-12,Epsilon Eridani
+2,53,Hal,2196-04,Gliese 877
+2,54,Hal,2197-10,En route
+2,55,Bill,2204-10,Gliese 54
+2,56,Bob,2183-01,Delta Eridani
+2,57,Bill,2204-10,Epsilon Eridani
+2,58,Howard,2198-07,Interstellar space
+2,59,Bill,2205-04,Epsilon Eridani
+2,60,Claude,2205-05,Gamma Pavonis
+2,61,Oliver,2205-09,Alpha Centauri
+2,62,Mulder,2201-11,Eta Cassiopeiae
+2,63,Jacques,2207-02,Delta Pavonis
+2,64,Bill,2207-03,Epsilon Eridani
+2,65,Bob,2195-01,Delta Eridani
+2,66,Bill,2208-01,Epsilon Eridani
+2,67,Howard,2210-12,HIP 14101
+2,68,Jacques,2212-09,Delta Pavonis
+2,69,Howard,2211-01,Omicron² Eridani
+2,70,Howard,2211-05,HIP 14101
+2,71,Bob,2213-06,Delta Eridani
+2,72,Bill,2217-02,Delta Pavonis
+2,73,Phineas,2217-02,Delta Pavonis
+2,74,Bill,2217-05,Delta Pavonis
+2,75,Howard,2216-01,HIP 14101
+2,76,Bob,2220-11,Delta Eridani
+2,77,Bill,2221-04,Delta Pavonis
+3,1,Bob,2224-03,
+3,2,Howard,2217-02,
+3,3,Marcus,2212-11,
+3,4,Howard,2217-11,
+3,5,Bob,2224-03,
+3,6,Bill,2223-01,
+3,7,Howard,2217-11,
+3,8,Marcus,2214-06,
+3,9,Howard,2218-02,
+3,10,Bob,2224-03,
+3,11,Mario,2223-03,
+3,12,Riker,2218-10,
+3,13,Marcus,2215-02,
+3,14,Howard,2218-05,
+3,15,Riker,2227-04,
+3,16,Marcus,2215-03,
+3,17,Icarus & Daedalus,2232-01,
+3,18,Mack,2220-10,
+3,19,Marcus,2215-09,
+3,20,Howard,2219-06,
+3,21,Mack,2223-06,
+3,22,Herschel,2227-03,
+3,23,Howard,2220-05,
+3,24,Herschel,2227-04,
+3,25,Bill,2223-06,
+3,26,Marcus,2215-09,
+3,27,Herschel,2227-07,
+3,28,Bob,2224-04,
+3,29,Howard,2220-05,
+3,30,Bill,2223-06,
+3,31,Marcus,2215-09,
+3,32,Bill,2227-09,
+3,33,Bill,2227-10,
+3,34,Bob,2224-09,
+3,35,Marcus,2215-10,
+3,36,Riker,2227-10,
+3,37,Howard,2220-09,
+3,38,Herschel,2236-09,
+3,39,Marcus,2218-02,
+3,40,Bob,2225-01,
+3,41,Howard,2220-10,
+3,42,Mack,2228-02,
+3,43,Icarus & Daedalus,2240-03,
+3,44,Howard,2220-12,
+3,45,Jacques,2247-05,
+3,46,Howard,2221-06,
+3,47,Bill,2240-12,
+3,48,Jacques,2256-07,
+3,49,Mario,2248-11,
+3,50,Bob,2225-04,
+3,51,Bill,2230-06,
+3,52,Riker,2252-02,
+3,53,Bill,2230-08,
+3,54,Riker,2257-03,
+3,55,Bill,2243,
+3,56,Howard,2226-12,
+3,57,Riker,2257-04,
+3,58,Herschel,2257-04,
+3,59,Howard,2230-10,
+3,60,,2257-04,
+3,61,Bob,2232-09,
+3,62,Howard,2244-02,
+3,63,Herschel,2257-04,
+3,64,Riker,2257-04,
+3,65,Herschel,2257-04,
+3,66,Riker,2257-04,
+3,67,Herschel,2257-04,
+3,68,Riker,2257-04,
+3,69,Bob,2233-05,
+3,70,Icarus & Daedalus,2257-04,
+3,71,Riker,2257-04,
+3,72,Bob,2233-06,
+3,73,Bill,2258-01,
+3,74,Jacques,2257-04,
+3,75,Herschel,2259-01,
+3,76,Bob,2263-10,
+4,1.1,Jacques,2331-11,
+4,1.2,Bob,2296-01,
+4,1.3,Bob,2331-09,
+4,1.4,Herschel,2332-10,
+4,1.5,Bob,2332-11,
+4,1.6,Bob,2333-05,
+4,1.7,Will,2333-06,
+4,1.8,Bob,2333-07,
+4,1.9,Bob,2333-08,
+4,1.10,Herschel,2333-09,
+4,1.11,Bob,2333-10,
+4,1.12,Bob,2333-11,
+4,1.13,Howard,2333-12,
+4,1.14,Bob,2334-04,
+4,1.15,Bob,2334-05,
+4,1.16,Will,2334-05,
+4,1.17,Bob,2334-06,
+4,1.18,Will,2334-06,
+4,1.19,Bob,2334-06,
+4,1.20,Marcus,2334-07,
+4,1.21,Bob,2334-07,
+4,1.22,Bob,2334-07,
+4,1.23,Bill,2334-07,
+4,1.24,Bob,2334-07,
+4,1.25,Bob,2334-07,
+4,1.26,Bill,2334-07,
+4,1.27,Bob,2334-07,
+4,1.28,Will,2334-07,
+4,1.29,Bob,2334-07,
+4,1.30,Bill,2334-07,
+4,1.31,Bob,2334-07,
+4,1.32,Bob,2334-07,
+4,1.33,Bill,2334-07,
+4,1.34,Bob,2334-07,
+4,2.1,Bob,2334-07,
+4,2.2,Will,2334-07,
+4,2.3,Bob,2334-07,
+4,2.4,Bill,2334-07,
+4,2.5,Bob,2334-07,
+4,2.6,Bill,2334-07,
+4,2.7,Claude,2334-07,
+4,2.8,Bob,2334-07,
+4,2.9,Will,2334-07,
+4,2.10,Bob,2334-07,
+4,2.11,Will,2334-07,
+4,2.12,Bob,2334-07,
+4,2.13,Herschel,2334-07,
+4,2.14,Bob,2334-07,
+4,2.15,Howard,2334-07,
+4,2.16,Bob,2334-07,
+4,2.17,Bill,2334-08,
+4,2.18,Bob,2334-08,
+4,2.19,Howard,2334-08,
+4,2.20,Bob,2334-08,
+4,2.21,Bill,2334-09,
+4,2.22,Bob,2334-09,
+4,2.23,Bob,2334-09,
+4,2.24,Bill,2334-09,
+4,2.25,Bob,2334-09,
+4,2.26,Bill,2334-09,
+4,2.27,Bob,2334-09,
+4,2.28,Bill,2334-09,
+4,2.29,Bob,2334-09,
+4,2.30,Bob,2334-09,
+4,2.31,Bill,2334-09,
+4,2.32,Bob,2334-10,
+4,2.33,Bob,2334-12,
+5,1,Icarus,2309-03,Interstellar
+5,2,Bill,2336-01,Epsilon Eridani
+5,3,Icarus,2312-06,Interstellar
+5,4,Bob,2336-02,En route to 82 Eridani
+5,5,Icarus,2320-09,Alien system
+5,6,Bill,2336-02,Skippyland
+5,7,Herschel,2330-01,En route to Omicron² Eridani
+5,8,Icarus,2320-09,Alien system
+5,9,Bill,2336-05,Epsilon Eridani
+5,10,Herschel,2330-03,En route to Omicron² Eridani
+5,11,Bill,2336-09,VR
+5,12,Icarus,2320-09,Alien system
+5,13,Bill,2337-02,VR
+5,14,Icarus,2321-04,Wormhole network
+5,15,Bill,2337-03,VR
+5,16,Bob,2340-03,Eta Leporis
+5,17,Bill,2337-03,VR
+5,18,Icarus,2321-07,Wormhole network
+5,19,Bill,2337-04,VR
+5,20,Will,2339-08,BSC 142
+5,21,Bill,2337-04,Epsilon Eridani
+5,22,Bob,2342-09,82 Eridani
+5,23,Howard,2342-08,Big Top
+5,24,Icarus,2321-08,Wormhole network
+5,25,Bob,2342-10,Heaven's River
+5,26,Howard,2342-08,Gamma Pavonis
+5,27,Bill,2337-10,VR
+5,28,Icarus,2321-08,Hub Zero
+5,29,Howard,2342-10,Big Top
+5,30,Bob,2342-11,VR
+5,31,Howard,2342-11,Omicron² Eridani
+5,32,Ferb,2342-03,Interstellar
+5,33,Howard,2342-12,Omicron² Eridani
+5,34,Bill,2342-12,VR
+5,35,Will,2342-12,Interstellar
+5,36,Howard,2343-03,Jabberwocky
+5,37,Icarus,2321-08,Sentry system
+5,38,Bill,2343-05,VR
+5,39,Bob,2343-06,VR
+5,40,Howard,2343-09,Jabberwocky
+5,41,Bill,2343-07,Sol
+5,42,Howard,2343-09,Jabberwocky
+5,43,Icarus,2321-10,Centaurvania
+5,44,Howard,2344-01,Jabberwocky
+5,45,Howard,2344-03,Big Top
+5,46,Bob,2344-07,VR
+5,47,Howard,2344-04,Jabberwocky
+5,48,Icarus,2329-01,Centaurvania
+5,49,Bob,2341-08,VR
+5,50,Howard,2344-06,Jabberwocky
+5,51,Bill,2343-09,Sol
+5,52,Icarus,2337-07,Roanoke
+5,53,Howard,2344-08,Jabberwocky
+5,54,Icarus,2337-08,Roanoke
+5,55,Howard,2344-08,Jabberwocky
+5,56,Icarus,2338-01,Roanoke
+5,57,Howard,2344-09,Jabberwocky
+5,58,Bill,2344-09,Epsilon Eridani
+5,59,Howard,2344-09,Jabberwocky
+5,60,Icarus,2338-02,Galactic core
+5,61,Bill,2344-12,Skippyland
+5,62,Howard,2344-10,Big Top
+5,63,Bill,2345-01,Epsilon Eridani
+5,64,Ferb,2345-06,Galactic north
+5,65,Icarus,2345-06,Galactic core
+5,66,Herschel,2345-02,Omicron² Eridani
+5,67,Bill,2345-01,Skippyland
+5,68,Icarus,2345-06,Galactic core
+5,69,Herschel,2345-02,Omicron² Eridani
+5,70,Bill,2345-06,Epsilon Eridani
+5,71,Bill,2345-06,VR
+5,72,Bob,2345-08,Epsilon Eridani
+6,1,Kevin,2347,Interstellar
+6,2,Icarus,2347-06,VR
+6,3,Greg,2347-08,Interstellar
+6,4,Icarus,2347-08,Malacca
+6,5,Howard,2347-08,Jabberwocky
+6,6,Icarus,2347-08,Abydos
+6,7,Howard,2347-08,82 Eridani
+6,8,Bob,2347-09,HIP 84051
+6,9,Bill,2347-09,Epsilon Eridani
+6,10,Calvin,2347-08,Wormhole network
+6,11,Bill,2347-09,VR
+6,12,Bob,2347-09,Aboard ship
+6,13,Icarus,2347-09,Wormhole network
+6,14,Bill,2347-09,VR
+6,15,Will,2347-10,Gehenna
+6,16,Calvin,2347-09,Wormhole network
+6,17,Howard,2347-09,Omicron² Eridani
+6,18,Icarus,2347-09,Wormhole network
+6,19,Howard,2347-09,Abydos
+6,20,Calvin,2347-09,Epsilon Eridani
+6,21,Howard,2347-09,VR
+6,22,Calvin,2347-10,Edge of the galaxy
+6,23,Howard,2347-10,
+6,24,Bill,2347-10,VR
+6,25,Calvin,2347-10,Edge of the galaxy
+6,26,Bob,2347-10,Aboard ship
+6,27,Calvin,2347-10,VR
+6,28,Bob,2347-10,Aboard ship
+6,29,Bill,2347-11,Epsilon Eridani
+6,30,Calvin,2347-11,Wormhole network
+6,31,Will,2347-11,Sol
+6,32,Bill,2347-11,Epsilon Eridani
+6,33,Will,2347-12,Sol
+6,34,Icarus,2347-12,Malacca
+6,35,Bill,2347-12,Epsilon Eridani
+6,36,Will,2347-12,VR
+6,37,Bill,2347-12,VR
+6,38,Bill,2347-12,Epsilon Eridani
+6,39,Bob,2347-12,HIP 84051
+6,40,Bob,2347-12,VR
+6,41,Bill,2347-12,Epsilon Eridani
+6,42,Bill,2348-01,Epsilon Eridani
+6,43,Bill,2348-01,Epsilon Eridani
+6,44,Bill,2348-01,VR
+6,45,Bill,2348-01,Epsilon Eridani
+6,46,Calvin,2348-01,Globular cluster
+6,47,Bill,2348-01,Epsilon Eridani
+6,48,Calvin,2348-01,Epsilon Eridani
+6,49,Bill,2348-01,VR
+6,50,Calvin,2348-01,Globular cluster
+6,51,Bill,2348-02,Epsilon Eridani
+6,52,Calvin,2348-02,Wormhole network
+6,53,Bill,2348-02,Epsilon Eridani
+6,54,Calvin,2348-02,Red dwarf system
+6,55,Bill,2348-03,VR
+6,56,Will,2348-03,VR
+6,57,Bill,2348-03,Epsilon Eridani
+6,58,Bob,2348-03,VR
+6,59,Bill,2348-04,Abydos
+6,60,Icarus,2348-04,Wormhole network
+6,61,Bill,2348-04,Epsilon Eridani
+6,62,Bob,2348-04,HIP 84051
+6,63,Icarus,2348-05,Galactic core
+6,64,Bill,2348-04,VR
+6,65,Calvin,2348-03,Wormhole network
+6,66,Bob,2348-04,VR
+6,67,Icarus,2348-07,Galactic core
+6,68,Will,2348-04,Sol
+6,69,Bill,2348-05,Epsilon Eridani
+6,70,Bob,2348-05,Epsilon Eridani
+6,71,Icarus,2348-07,Red dwarf system
