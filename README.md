@@ -1,6 +1,6 @@
 # Bob Map
 
-A spoiler-free companion to Dennis E. Taylor's **Bobiverse** books: a to-scale 3D star map and a Bob family tree that only show what you've read so far.
+A spoiler-free companion to Dennis E. Taylor's **Bobiverse** books: a to-scale 3D star map and a Bob family tree that only show what you have read so far.
 
 **Live page:** https://deanpenner.github.io/Bobiverse-Tracker/
 
