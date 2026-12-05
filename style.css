@@ -164,4 +164,4 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:0}
 #unvBtn[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
 
 /* dp/ logo */
-.dp-mark{font-family:"Geist",system-ui,sans-serif;font-weight:200;font-size:24px;letter-spacing:-0.01em;line-height:1;text-decoration:none;color:var(--ink);white-space:nowrap;display:block;gap:0}.dp-mark .dp-s{color:var(--accent)}.dp-mark .dp-n{color:var(--muted)}
+.dp-mark{font-family:"Geist",system-ui,sans-serif;font-weight:200;font-size:22px;letter-spacing:-0.01em;line-height:1;text-decoration:none;color:var(--ink);white-space:nowrap;display:block;gap:0}.dp-mark .dp-s{color:var(--accent)}.dp-mark .dp-n{color:var(--muted)}
