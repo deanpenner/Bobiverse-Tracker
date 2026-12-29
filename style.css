@@ -11,9 +11,9 @@
 [hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
-.wrap{max-width:1328px;margin:0 auto;padding:24px clamp(20px,5vw,64px) 40px}
+.wrap{max-width:1328px;margin:0 auto;padding:19px clamp(20px,5vw,64px) 40px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-h1{font:300 clamp(40px,6vw,72px)/1.05 var(--title);text-align:center;text-wrap:balance;margin:44px 0 18px}
+h1{font:300 clamp(40px,6vw,72px)/1.05 var(--title);text-align:center;text-wrap:balance;margin:49px 0 18px}
 h2,.info h3{font:300 30px/1.15 var(--title);color:var(--ink);margin:0 0 18px}
 button,select{font:inherit;color:var(--ink)}
 button{border:0;background:none;padding:0;cursor:pointer}
@@ -23,7 +23,9 @@ select{appearance:none;border:0;border-bottom:1px solid var(--edge);border-radiu
 select option{background:var(--panel);color:var(--ink)}
 
 /* header */
-.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.top{display:flex;align-items:center;justify-content:flex-end;min-height:36px;gap:10px}
+/* The dp/ mark sits where it does on deanpenner.com, on every project, so it never moves. */
+.brand{position:absolute;top:26px;left:clamp(20px,5vw,72px)}
 .dp-mark{font:200 22px/1 "Geist",system-ui,sans-serif;letter-spacing:-.01em;text-decoration:none;color:var(--ink);white-space:nowrap}
 .dp-mark .dp-s{color:var(--accent)}.dp-mark .dp-n{color:var(--muted)}
 .top-tools{display:flex;gap:12px;align-items:center}
@@ -145,7 +147,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .foot a{color:var(--muted);text-underline-offset:3px}
 
 @media (max-width:760px){
-  .wrap{padding-top:16px} h1{margin:28px 0 12px} h2,.info h3{font-size:26px}
+  h1{margin:28px 0 12px} h2,.info h3{font-size:26px}
   .reading{gap:4px 20px;margin-bottom:18px} .chrow{gap:10px}.chrow .btn,.seg button{min-height:44px}
   .stage{height:58vh;margin:0 calc(-1*clamp(20px,5vw,64px))} .hud{left:20px;top:18px;font-size:30px} .stage-i{right:20px;top:20px}
   .tools{right:20px;left:20px;max-width:none;justify-content:flex-start;gap:0 16px} .tools button{min-height:36px} .gal-regions{bottom:auto;top:84px;left:20px}
@@ -161,8 +163,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 @media (pointer:coarse) and (max-width:700px),(pointer:coarse) and (max-height:500px){
   html:not(.phone-ok) body{overflow:hidden}
   html:not(.phone-ok) body>:not(.phone-note),html:not(.phone-ok) body>:not(.phone-note) *{visibility:hidden!important}
-  html:not(.phone-ok) .phone-note{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;padding:24px 28px;background:var(--bg)}
-  .phone-note .dp-mark{position:absolute;top:24px;left:28px}
+  html:not(.phone-ok) .phone-note{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;padding:24px clamp(20px,5vw,72px);background:var(--bg)}
+  .phone-note .dp-mark{position:absolute;top:26px;left:clamp(20px,5vw,72px)}
   .phone-note p{margin:0;font-size:17px;color:var(--muted)}
   .phone-note .phone-h{font:300 36px/1.1 var(--title);color:var(--ink);text-wrap:balance}
   .phone-note .phone-go{margin-top:14px;min-height:46px;padding:0 24px;font-size:15px;font-weight:500;border-radius:999px;background:var(--ink);color:var(--bg)}
