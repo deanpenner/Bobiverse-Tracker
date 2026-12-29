@@ -284,7 +284,7 @@ function readouts(state){
   const g=state.gone.filter(x=>!x.nowhere); if(g.length) h+=`<div class="sysrow"><b>Left · ???</b><div class="chips">${g.map(x=>`<span class="chip unk" data-bob="${esc(x.id)}">${esc(x.m.b.name)}</span>`).join("")}</div></div>`;
   const nw=state.gone.filter(x=>x.nowhere); if(nw.length) h+=`<div class="sysrow"><b>Somewhere</b><div class="chips">${nw.map(x=>`<span class="chip unk" data-bob="${esc(x.id)}">${esc(x.m.b.name)}</span>`).join("")}</div></div>`;
   $("where").innerHTML=h||'<p class="empty">No Bobs yet.</p>';
-  renderInfo(state);
+  renderInfo(state); renderPicked();
   // tree (redrawn only when something visible changed)
   const sig=Object.keys(V.bobs).map(id=>{const st=bobAt(V.bobs[id],T); return id+":"+(st?(st.status+(st.transit?">"+st.transit.to:st.gone?"?":st.at)):"-");}).join("|")+"|"+(sel?sel.id:"");
   if(sig!==treeSig){treeSig=sig; $("tree").innerHTML=treeSVG();}
@@ -308,6 +308,10 @@ function renderInfo(state){
     box.innerHTML=`<h3>${esc(m.b.name)}${m.b.unsure?' <span class="unsure">unconfirmed</span>':""}</h3><p class="meta">${m.b.gen||m.b.parent?"Gen "+(genLabel(m.b)||"?")+" · ":""}from ${esc(par)}</p><p style="margin:0 0 4px">${esc(where)}${est}</p>
       ${log.length?`<ol>${log.map(e=>`<li><span class="ch">${fmtY(chYear(e[0],e[1]))}</span> ${esc(e[3])}</li>`).join("")}</ol>`:""}`;}
 }
+// What you tapped, named on the map itself; the full notes are below it
+function renderPicked(){ const p=$("picked"); if(!sel||galaxy){p.hidden=true;return}
+  const h=$("infoBox").querySelector("h3"), m=sel.kind==="bob"?$("infoBox").querySelectorAll("p")[1]:$("infoBox").querySelector(".meta");
+  p.hidden=false; p.innerHTML=`<b>${esc(h.firstChild.textContent)}</b><span>${esc(m?m.firstChild.textContent:"")}</span><button type="button">More</button>`; }
 function genLabel(b){ if(b.gen) return b.gen; const p=b.parent&&BOBS.find(x=>x.id===b.parent); return p?(genLabel(p)||0)+1:null; }
 
 // ---------- family tree diagram (as of the timeline position) ----------
@@ -322,18 +326,19 @@ function treeSVG(){
   if(orph.length){ if(row) row+=0.4; const s=row; kids["?"]=orph; orph.forEach(o=>lay(o,1)); P["?"]={d:0,y:(s+row-1)/2}; }
   if(oth.length){ if(row) row+=0.4; const s=row; kids["~"]=oth; oth.forEach(o=>lay(o,1)); P["~"]={d:0,y:(s+row-1)/2}; }
   if(!row) return '<p class="empty">No Bobs yet.</p>';
-  const W=94,H=36,CX=114,RY=44,TOP=24, maxD=Math.max(0,...Object.values(P).map(p=>p.d));
+  const W=94,H=36,RY=44,TOP=24, maxD=Math.max(0,...Object.values(P).map(p=>p.d));
+  const CX=Math.max(114,Math.min(280,($("tree").clientWidth-W-8)/Math.max(1,maxD))); // the columns spread to fill the page
   const X=d=>4+d*CX, Y=y=>TOP+y*RY, w=X(maxD)+W+4, h=TOP+row*RY;
   let o=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Bob family tree">`;
-  for(let d=0;d<=maxD;d++) o+=`<text class="t-col" x="${X(d)+W/2}" y="12" text-anchor="middle">GEN ${d+1}</text>`;
+  for(let d=0;d<=maxD;d++) o+=`<text class="t-col" x="${X(d)+W/2}" y="12" text-anchor="middle">Generation ${d+1}</text>`;
   for(const [p,ks] of Object.entries(kids)){ if(!P[p]) continue; const x1=X(P[p].d)+W, y1=Y(P[p].y)+H/2;
     ks.forEach(c=>{const x2=X(P[c].d), y2=Y(P[c].y)+H/2, mx=(x1+x2)/2; o+=`<path class="edge" d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}"/>`;}); }
   const short=l=>{l=(l||"—").replace("Omicron²","o²").replace(/Eridani/g,"Eri").replace("Epsilon","ε").replace("Centauri","Cen"); return l.length>16?l.slice(0,15)+"…":l;};
   for(const [id,p] of Object.entries(P)){ const x=X(p.d), y=Y(p.y);
-    if(id==="?"||id==="~"){ o+=`<g class="n-g unk"><rect class="n-box" x="${x}" y="${y}" width="${W}" height="${H}" rx="9"/><text class="t-name" x="${x+W/2}" y="${y+22}" text-anchor="middle">${id==="?"?"parent ?":"not Bobs"}</text></g>`; continue; }
+    if(id==="?"||id==="~"){ o+=`<g class="n-g unk"><rect class="n-box" x="${x}" y="${y}" width="${W}" height="${H}" rx="4"/><text class="t-name" x="${x+W/2}" y="${y+22}" text-anchor="middle">${id==="?"?"parent ?":"not Bobs"}</text></g>`; continue; }
     const L=live[id], st=L.st, loc=st.transit?"→ "+st.transit.to:st.gone?"???":st.at;
     const cls=["n-g",st.status==="lost"?"lost":"",st.status==="missing"?"missing":"",st.transit?"tr":"",L.m.b.kind==="other"?"other":"",sel&&sel.id===id?"sel":""].join(" ");
-    o+=`<g class="${cls}" data-bob="${esc(id)}" tabindex="0" role="button" aria-label="${esc(L.m.b.name)}"><rect class="n-box" x="${x}" y="${y}" width="${W}" height="${H}" rx="9"/><text class="t-name" x="${x+9}" y="${y+15}">${esc(L.m.b.name)}</text><text class="t-loc" x="${x+9}" y="${y+28}">${esc(short(loc))}</text></g>`;
+    o+=`<g class="${cls}" data-bob="${esc(id)}" tabindex="0" role="button" aria-label="${esc(L.m.b.name)}"><rect class="n-box" x="${x}" y="${y}" width="${W}" height="${H}" rx="4"/><text class="t-name" x="${x+9}" y="${y+15}">${esc(L.m.b.name)}</text><text class="t-loc" x="${x+9}" y="${y+28}">${esc(short(loc))}</text></g>`;
   }
   return o+"</svg>";
 }
@@ -403,6 +408,7 @@ function wire(){
     if(!showUnverified&&!BOOKS[pos[0]].verified){ const v=bookList(); const last=v[v.length-1]; setPos([last,BOOKS[last].chapters]); } else renderControls(); };
   const tog=(id,key,fn)=>{$(id).onclick=()=>{show[key]=!show[key];$(id).setAttribute("aria-pressed",show[key]);fn&&fn();lastReadT=-1;};};
   tog("tNames","names"); tog("tRoutes","routes"); tog("tNeigh","neigh",()=>neighGroup.visible=show.neigh); tog("tGrid","grid",()=>gridGroup.visible=show.grid);
+  $("picked").onclick=e=>{ if(e.target.closest("button")) $("infoBox").scrollIntoView({behavior:"smooth",block:"start"}); };
   $("tReset").onclick=()=>galaxy?setGalaxy(true):resetView();
   $("tGalaxy").onclick=()=>setGalaxy(!galaxy);
   $("galRegions").onclick=e=>{const b=e.target.closest("[data-region]"); if(b) goRegion(b.dataset.region);};
@@ -421,7 +427,7 @@ function wire(){
     for(const it of frameItems){ if(it.kind==="ring"||it.sx==null) continue; const d=Math.hypot(it.sx-x,it.sy-y); if(d<bd){bd=d;best=it;} }
     if(!best){ const v=new THREE.Vector3(); for(const id in bobObj){const s=bobObj[id]; if(!s.visible) continue; v.copy(s.position).project(camera); const d=Math.hypot((v.x+1)/2*r.width-x,(1-v.y)/2*r.height-y); if(d<bd){bd=d;best={kind:"bob",id};}} }
     if(best&&best.kind==="region") goRegion(best.id); else if(best) select(best.kind,best.id,false); else {sel=null;lastReadT=-1;} });
-  window.addEventListener("resize",resize);
+  window.addEventListener("resize",()=>{resize(); treeSig=""; lastReadT=-1;});
 }
 function resize(){const w=stage.clientWidth,h=stage.clientHeight; renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();}
 let last=performance.now();

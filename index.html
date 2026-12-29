@@ -7,7 +7,7 @@
 <meta name="description" content="A spoiler-free 3D star map and family tree for Dennis E. Taylor's Bobiverse books.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Caveat:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200&family=Jost:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>
 // Phones get a note that recommends a computer. "Continue anyway" opens the map for the rest of the visit.
@@ -16,7 +16,6 @@ document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return
   try{sessionStorage.setItem("bobmap.phoneOk","1");}catch(err){}
   document.documentElement.classList.add("phone-ok"); });
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@200&display=swap" rel="stylesheet">
 </head>
 <body>
 <div class="phone-note">
@@ -36,9 +35,8 @@ document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return
     </div>
   </header>
 
-  <div class="layout">
-  <div class="side">
-  <section class="card reading" aria-label="Reading position">
+  <h1>Where the Bobs are</h1>
+  <section class="reading" aria-label="Reading position">
     <div class="seg" id="bookSeg" role="group" aria-label="Book"></div>
     <div class="chrow">
       <button type="button" class="btn" id="prev" aria-label="Previous chapter">‹</button>
@@ -48,25 +46,12 @@ document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return
     </div>
     <button type="button" id="conf" class="conf" hidden></button>
     <button class="i" type="button" data-tip="reading" aria-label="How spoiler protection works">i</button>
-    <div class="unv"><button type="button" class="btn" id="unvBtn" aria-pressed="false" hidden>Show unverified books</button><button class="i" type="button" data-tip="unverified" aria-label="About unverified books">i</button></div>
   </section>
-
-  <section class="counters" aria-label="Counts">
-    <div class="tile"><b id="cActive">0</b><span>Bobs</span></div>
-    <div class="tile"><b id="cLost">0</b><span>Lost</span></div>
-    <div class="tile"><b id="cGen">0</b><span>Max gen</span></div>
-    <div class="tile"><b id="cSys">0</b><span>Systems</span></div>
-    <button class="i corner" type="button" data-tip="counts" aria-label="About these counts">i<em id="factDot" hidden></em></button>
-  </section>
-  <section class="card info" id="infoBox" aria-live="polite"></section>
-  <section class="card wherebox"><h2>Who's where</h2><div id="where"></div></section>
-  </div>
-  <div class="main">
-
   <section class="stage" id="stage" aria-label="3D star map">
     <canvas id="gl"></canvas>
     <div id="labels"></div>
     <div class="hud" id="hud"></div>
+    <div class="picked" id="picked" hidden></div>
     <div class="tools">
       <button type="button" id="tNames" aria-pressed="true">Names</button>
       <button type="button" id="tNeigh" aria-pressed="true">Other stars</button>
@@ -79,8 +64,7 @@ document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return
     <div class="gal-regions" id="galRegions" hidden></div>
     <div class="loading" id="loading">Loading…</div>
   </section>
-
-  <section class="card tl" aria-label="Timeline">
+  <section class="tl" aria-label="Timeline">
     <button type="button" id="play" aria-label="Play">▶</button>
     <div class="track">
       <div id="ticks"></div>
@@ -90,14 +74,24 @@ document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return
     </div>
     <select id="speed" aria-label="Playback speed"><option value="1">1 yr/s</option><option value="3" selected>3 yr/s</option><option value="8">8 yr/s</option></select>
   </section>
-
+  <section class="counters" aria-label="Counts">
+    <div class="tile"><b id="cActive">0</b><span>Bobs</span></div>
+    <div class="tile"><b id="cLost">0</b><span>Lost</span></div>
+    <div class="tile"><b id="cGen">0</b><span>Generations</span></div>
+    <div class="tile"><b id="cSys">0</b><span>Systems</span></div>
+    <button class="i corner" type="button" data-tip="counts" aria-label="About these counts">i<em id="factDot" hidden></em></button>
+  </section>
+  <div class="pair">
+    <section class="info" id="infoBox" aria-live="polite"></section>
+    <section class="wherebox"><h2>Who's where</h2><div id="where"></div></section>
   </div>
-  </div>
 
-  <section class="card" aria-labelledby="treeH">
+  <section class="treebox" aria-labelledby="treeH">
     <div class="phead"><h2 id="treeH">Family tree</h2><button class="i" type="button" data-tip="tree" aria-label="About the family tree">i</button></div>
     <div class="scroll" id="tree"></div>
   </section>
+
+  <div class="unv"><button type="button" class="btn" id="unvBtn" aria-pressed="false" hidden>Show unverified books</button><button class="i" type="button" data-tip="unverified" aria-label="About unverified books">i</button></div>
 
   <footer class="foot">
     <span>Fan-made · not affiliated with Dennis E. Taylor</span>
