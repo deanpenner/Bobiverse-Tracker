@@ -421,10 +421,6 @@ function wire(){
     for(const it of frameItems){ if(it.kind==="ring"||it.sx==null) continue; const d=Math.hypot(it.sx-x,it.sy-y); if(d<bd){bd=d;best=it;} }
     if(!best){ const v=new THREE.Vector3(); for(const id in bobObj){const s=bobObj[id]; if(!s.visible) continue; v.copy(s.position).project(camera); const d=Math.hypot((v.x+1)/2*r.width-x,(1-v.y)/2*r.height-y); if(d<bd){bd=d;best={kind:"bob",id};}} }
     if(best&&best.kind==="region") goRegion(best.id); else if(best) select(best.kind,best.id,false); else {sel=null;lastReadT=-1;} });
-  // theme: auto → light → dark → auto
-  $("themeBtn").onclick=()=>{const root=document.documentElement, cur=root.getAttribute("data-theme"), sysDark=matchMedia("(prefers-color-scheme: dark)").matches;
-    const next=cur?null:(sysDark?"light":"dark"); if(next){root.setAttribute("data-theme",next);} else root.removeAttribute("data-theme");
-    try{ next?localStorage.setItem("bobmap.theme",next):localStorage.removeItem("bobmap.theme"); }catch(e){} lastReadT=-1; treeSig=""; };
   window.addEventListener("resize",resize);
 }
 function resize(){const w=stage.clientWidth,h=stage.clientHeight; renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();}
