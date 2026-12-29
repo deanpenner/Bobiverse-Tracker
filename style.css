@@ -1,10 +1,10 @@
 /* Bob Map: futuristic star-chart panels with a little nerdy whimsy (doodled probe, sticky-note counters, handwritten asides).
-   One dark look for everyone, so the page and the 3D map read as one sky. */
+   One light look for everyone; the 3D map is always deep space. */
 :root{
-  --bg:#080d1a; --card:#0f1729; --card2:#151f36; --line:#24304b; --ink:#e6ebf5; --muted:#8e9bb5;
-  --accent:#ffb547; --accent-ink:#1a1205; --bob:#5fd4ff; --lost:#ff6b6b; --sticky:#1d2742; --sticky2:#142338;
+  --bg:#f3f1ea; --card:#fffdf7; --card2:#f1eee4; --line:#ddd6c6; --ink:#1d2433; --muted:#667087;
+  --accent:#d9831f; --accent-ink:#2a1a05; --bob:#0f8fbf; --lost:#c43d3d; --sticky:#fff4c8; --sticky2:#e4f4ff;
   --display:"Chakra Petch",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace; --hand:"Caveat","Comic Sans MS",cursive;
-  color-scheme:dark;
+  color-scheme:only light;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
