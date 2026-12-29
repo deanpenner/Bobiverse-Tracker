@@ -165,3 +165,16 @@ input[type=range]{width:100%;accent-color:var(--accent);margin:0}
 
 /* dp/ logo */
 .dp-mark{font-family:"Geist",system-ui,sans-serif;font-weight:200;font-size:22px;letter-spacing:-0.01em;line-height:1;text-decoration:none;color:var(--ink);white-space:nowrap;display:block;gap:0}.dp-mark .dp-s{color:var(--accent)}.dp-mark .dp-n{color:var(--muted)}
+
+/* Phones, upright or sideways: recommend a computer first. Touch screens only, so small windows on a computer skip it. */
+.phone-note{display:none}
+@media (pointer:coarse) and (max-width:700px),(pointer:coarse) and (max-height:500px){
+  html:not(.phone-ok) body{overflow:hidden}
+  html:not(.phone-ok) body>:not(.phone-note),html:not(.phone-ok) body>:not(.phone-note) *{visibility:hidden!important}
+  html:not(.phone-ok) .phone-note{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;padding:24px 28px;background:var(--bg)}
+  .phone-note .dp-mark{position:absolute;top:24px;left:28px}
+  .phone-note p{margin:0;font-size:18px;color:var(--muted)}
+  .phone-note .phone-h{font:600 30px/1.15 var(--display);color:var(--ink);text-wrap:balance}
+  .phone-go{margin-top:14px;padding:12px 24px;font:600 16px var(--display);border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+  .phone-back{padding:10px 0;font-weight:600;color:var(--ink)}
+}

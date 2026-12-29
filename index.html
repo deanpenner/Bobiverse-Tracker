@@ -10,9 +10,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Caveat:wght@600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>try{var t=localStorage.getItem("bobmap.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<script>
+// Phones get a note that recommends a computer. "Continue anyway" opens the map for the rest of the visit.
+try{if(sessionStorage.getItem("bobmap.phoneOk")==="1")document.documentElement.classList.add("phone-ok");}catch(e){}
+document.addEventListener("click",e=>{ if(!e.target.closest(".phone-go")) return;
+  try{sessionStorage.setItem("bobmap.phoneOk","1");}catch(err){}
+  document.documentElement.classList.add("phone-ok"); });
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="phone-note">
+  <a class="dp-mark" href="https://deanpenner.com/" aria-label="deanpenner.com home">dp<span class="dp-s">/</span><span class="dp-n">bob-map</span></a>
+  <p class="phone-h">This works best on a computer.</p>
+  <p>It’s cramped on a phone, but you can still try it.</p>
+  <button type="button" class="phone-go">Continue anyway</button>
+  <a class="phone-back" href="https://deanpenner.com/">See my other projects</a>
+</div>
 <div class="wrap">
 
   <header class="top">
